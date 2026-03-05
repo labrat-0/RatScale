@@ -130,11 +130,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - GitHub: [@labrat-0](https://github.com/labrat-0)
 - Repository: [RatScale_1.1.0](https://github.com/labrat-0/RatScale_1.1.0)
 
-## 🙏 Acknowledgments
-
-- [JSZip](https://stuk.github.io/jszip/) - JavaScript library for creating ZIP files
-- [Vibe Coding](https://github.com/vibecoding) - For assistance with development
-- All the developers who provided feedback and suggestions
 
 ## 🔒 Privacy
 
